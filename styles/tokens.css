@@ -1,0 +1,198 @@
+@layer reset, base, theme, components, utilities;
+
+@layer theme {
+  :root {
+    color-scheme: light dark;
+
+    /* Literal light palette */
+    --bg-page-light: #f8fafc;
+    --bg-surface-light: #ffffff;
+    --bg-subtle-light: #f1f5f9;
+    --bg-tint-light: #e8eff7;
+    --text-main-light: #0f172a;
+    --text-secondary-light: #334155;
+    --text-muted-light: #475569;
+    --brand-light: #1e3a5f;
+    --brand-hover-light: #162d4a;
+    --on-brand-light: #ffffff;
+    --accent-light: #1d4ed8;
+    --accent-hover-light: #1e40af;
+    --border-light: #cbd5e1;
+    --border-strong-light: #64748b;
+    --badge-bg-light: #e0ecf8;
+    --badge-text-light: #1e3a5f;
+    --success-light: #047857;
+
+    /* Literal dark palette */
+    --bg-page-dark: #0b1120;
+    --bg-surface-dark: #111827;
+    --bg-subtle-dark: #1e293b;
+    --bg-tint-dark: #17253b;
+    --text-main-dark: #f8fafc;
+    --text-secondary-dark: #cbd5e1;
+    --text-muted-dark: #94a3b8;
+    --brand-dark: #93c5fd;
+    --brand-hover-dark: #bfdbfe;
+    --on-brand-dark: #0b1120;
+    --accent-dark: #60a5fa;
+    --accent-hover-dark: #93c5fd;
+    --border-dark: #334155;
+    --border-strong-dark: #94a3b8;
+    --badge-bg-dark: #1e3a5f;
+    --badge-text-dark: #dbeafe;
+    --success-dark: #34d399;
+
+    /* Semantic color tokens (light default fallback) */
+    --color-bg-page: var(--bg-page-light);
+    --color-bg-surface: var(--bg-surface-light);
+    --color-bg-subtle: var(--bg-subtle-light);
+    --color-bg-tint: var(--bg-tint-light);
+    --color-text-main: var(--text-main-light);
+    --color-text-secondary: var(--text-secondary-light);
+    --color-text-muted: var(--text-muted-light);
+    --color-brand: var(--brand-light);
+    --color-brand-hover: var(--brand-hover-light);
+    --color-on-brand: var(--on-brand-light);
+    --color-accent: var(--accent-light);
+    --color-accent-hover: var(--accent-hover-light);
+    --color-border: var(--border-light);
+    --color-border-strong: var(--border-strong-light);
+    --color-badge-bg: var(--badge-bg-light);
+    --color-badge-text: var(--badge-text-light);
+    --color-success: var(--success-light);
+
+    /* Font families */
+    --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Vazirmatn", sans-serif;
+    --font-fa: "Vazirmatn", system-ui, "Segoe UI", Tahoma, sans-serif;
+    --font-mono: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace;
+
+    /* Fluid typography scale (rem + vi, max <= 2.5 * min) */
+    --text-xs: clamp(0.75rem, 0.72rem + 0.15vi, 0.8125rem);
+    --text-sm: clamp(0.875rem, 0.84rem + 0.18vi, 0.9375rem);
+    --text-base: clamp(1rem, 0.96rem + 0.2vi, 1.0625rem);
+    --text-lg: clamp(1.125rem, 1.05rem + 0.35vi, 1.25rem);
+    --text-xl: clamp(1.25rem, 1.12rem + 0.65vi, 1.5rem);
+    --text-2xl: clamp(1.5rem, 1.25rem + 1.2vi, 2rem);
+    --text-3xl: clamp(1.875rem, 1.45rem + 2.1vi, 2.75rem);
+
+    /* Spacing scale */
+    --space-2xs: 0.25rem;
+    --space-xs: 0.5rem;
+    --space-sm: 0.75rem;
+    --space-md: 1rem;
+    --space-lg: 1.5rem;
+    --space-xl: 2rem;
+    --space-2xl: 3rem;
+    --space-3xl: 4rem;
+
+    /* Layout metrics */
+    --container-max: 70rem;
+    --measure: 65ch;
+
+    /* Radii */
+    --radius-sm: 0.375rem;
+    --radius-md: 0.625rem;
+    --radius-lg: 1rem;
+    --radius-pill: 9999px;
+
+    /* Elevation */
+    --shadow-sm: 0 1px 2px rgb(15 23 42 / 0.06);
+    --shadow-md: 0 8px 24px rgb(15 23 42 / 0.12);
+  }
+
+  :root:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+
+  :root:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+
+  @supports (color: light-dark(white, black)) {
+    :root {
+      --color-bg-page: light-dark(var(--bg-page-light), var(--bg-page-dark));
+      --color-bg-surface: light-dark(var(--bg-surface-light), var(--bg-surface-dark));
+      --color-bg-subtle: light-dark(var(--bg-subtle-light), var(--bg-subtle-dark));
+      --color-bg-tint: light-dark(var(--bg-tint-light), var(--bg-tint-dark));
+      --color-text-main: light-dark(var(--text-main-light), var(--text-main-dark));
+      --color-text-secondary: light-dark(var(--text-secondary-light), var(--text-secondary-dark));
+      --color-text-muted: light-dark(var(--text-muted-light), var(--text-muted-dark));
+      --color-brand: light-dark(var(--brand-light), var(--brand-dark));
+      --color-brand-hover: light-dark(var(--brand-hover-light), var(--brand-hover-dark));
+      --color-on-brand: light-dark(var(--on-brand-light), var(--on-brand-dark));
+      --color-accent: light-dark(var(--accent-light), var(--accent-dark));
+      --color-accent-hover: light-dark(var(--accent-hover-light), var(--accent-hover-dark));
+      --color-border: light-dark(var(--border-light), var(--border-dark));
+      --color-border-strong: light-dark(var(--border-strong-light), var(--border-strong-dark));
+      --color-badge-bg: light-dark(var(--badge-bg-light), var(--badge-bg-dark));
+      --color-badge-text: light-dark(var(--badge-text-light), var(--badge-text-dark));
+      --color-success: light-dark(var(--success-light), var(--success-dark));
+    }
+  }
+
+  @supports not (color: light-dark(white, black)) {
+    @media (prefers-color-scheme: dark) {
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])) {
+        --color-bg-page: var(--bg-page-dark);
+        --color-bg-surface: var(--bg-surface-dark);
+        --color-bg-subtle: var(--bg-subtle-dark);
+        --color-bg-tint: var(--bg-tint-dark);
+        --color-text-main: var(--text-main-dark);
+        --color-text-secondary: var(--text-secondary-dark);
+        --color-text-muted: var(--text-muted-dark);
+        --color-brand: var(--brand-dark);
+        --color-brand-hover: var(--brand-hover-dark);
+        --color-on-brand: var(--on-brand-dark);
+        --color-accent: var(--accent-dark);
+        --color-accent-hover: var(--accent-hover-dark);
+        --color-border: var(--border-dark);
+        --color-border-strong: var(--border-strong-dark);
+        --color-badge-bg: var(--badge-bg-dark);
+        --color-badge-text: var(--badge-text-dark);
+        --color-success: var(--success-dark);
+      }
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="dark"]) {
+      --color-bg-page: var(--bg-page-dark);
+      --color-bg-surface: var(--bg-surface-dark);
+      --color-bg-subtle: var(--bg-subtle-dark);
+      --color-bg-tint: var(--bg-tint-dark);
+      --color-text-main: var(--text-main-dark);
+      --color-text-secondary: var(--text-secondary-dark);
+      --color-text-muted: var(--text-muted-dark);
+      --color-brand: var(--brand-dark);
+      --color-brand-hover: var(--brand-hover-dark);
+      --color-on-brand: var(--on-brand-dark);
+      --color-accent: var(--accent-dark);
+      --color-accent-hover: var(--accent-hover-dark);
+      --color-border: var(--border-dark);
+      --color-border-strong: var(--border-strong-dark);
+      --color-badge-bg: var(--badge-bg-dark);
+      --color-badge-text: var(--badge-text-dark);
+      --color-success: var(--success-dark);
+    }
+  }
+
+  @media (forced-colors: active) {
+    :root {
+      --color-bg-page: Canvas;
+      --color-bg-surface: Canvas;
+      --color-bg-subtle: Canvas;
+      --color-bg-tint: Canvas;
+      --color-text-main: CanvasText;
+      --color-text-secondary: CanvasText;
+      --color-text-muted: GrayText;
+      --color-brand: Highlight;
+      --color-brand-hover: Highlight;
+      --color-on-brand: HighlightText;
+      --color-accent: LinkText;
+      --color-accent-hover: LinkText;
+      --color-border: CanvasText;
+      --color-border-strong: ButtonBorder;
+      --color-badge-bg: ButtonFace;
+      --color-badge-text: ButtonText;
+      --color-success: CanvasText;
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "en": {
+    "nav": {
+      "skipToContent": "Skip to main content",
+      "ariaLabel": "Primary navigation",
+      "about": "About",
+      "projects": "Projects",
+      "education": "Education",
+      "skills": "Skills",
+      "contact": "Contact"
+    },
+    "hero": {
+      "eyebrow": "Portfolio & Resume",
+      "gpaLabel": "Sharif CE GPA",
+      "gpaValue": "18.83/20.00",
+      "rankLabel": "Konkoor 2025",
+      "rankValue": "Rank 44 (Top 0.03%)",
+      "locationLabel": "Location",
+      "photoAlt": "Portrait of Nima Khalili",
+      "credentialsLabel": "Key academic highlights"
+    },
+    "actions": {
+      "langToggle": "فارسی",
+      "langToggleAria": "Switch language to Persian",
+      "themeToggle": "Theme",
+      "themeToDark": "Switch to dark theme",
+      "themeToLight": "Switch to light theme",
+      "copyEmail": "Copy email",
+      "copyPhone": "Copy phone",
+      "emailMe": "Email",
+      "callMe": "Phone",
+      "downloadResumeEn": "Resume PDF (EN)",
+      "downloadResumeFa": "Resume PDF (FA)",
+      "viewArch": "Architecture & Details",
+      "printResume": "Print Resume",
+      "backHome": "Back to Home"
+    },
+    "filters": {
+      "ariaLabel": "Filter projects by category",
+      "all": "All",
+      "fullstack": "Full-Stack Web",
+      "systems": "Systems & Game"
+    },
+    "projects": {
+      "eyebrow": "Selected Work",
+      "title": "Engineering Projects",
+      "subtitle": "Production web systems and object-oriented desktop architecture.",
+      "highlightsHeading": "Key Engineering Highlights",
+      "stackHeading": "Technology Stack",
+      "metricsHeading": "Key Metrics",
+      "emptyState": "No projects match this filter."
+    },
+    "education": {
+      "eyebrow": "Academic Background",
+      "title": "Education & Honors",
+      "subtitle": "Computer Engineering at Sharif University of Technology and national academic distinctions.",
+      "completedCoursework": "Completed Coursework",
+      "currentCoursework": "Current Coursework",
+      "honorsHeading": "Honors & Awards"
+    },
+    "skills": {
+      "eyebrow": "Capabilities",
+      "title": "Technical Skills & Languages",
+      "subtitle": "Core programming languages, full-stack tooling, DevOps workflow, and spoken languages.",
+      "technicalHeading": "Technical Matrix",
+      "languagesHeading": "Spoken Languages"
+    },
+    "contact": {
+      "eyebrow": "Get in Touch",
+      "title": "Contact & Profiles",
+      "subtitle": "Direct channels, developer profiles, and downloadable resume PDFs.",
+      "directHeading": "Direct Contact",
+      "profilesHeading": "Profiles & Links",
+      "resumesHeading": "Resume Documents",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "telegramLabel": "Telegram",
+      "websiteLabel": "Website",
+      "githubLabel": "GitHub",
+      "linkedinLabel": "LinkedIn",
+      "locationLabel": "Location"
+    },
+    "status": {
+      "copied": "Copied to clipboard.",
+      "copiedEmail": "Email address copied to clipboard.",
+      "copiedPhone": "Phone number copied to clipboard.",
+      "copyFailed": "Copy failed. Please select and copy manually.",
+      "filterCount": "Showing {count} project(s).",
+      "langChanged": "Language switched to English.",
+      "themeChanged": "Theme changed."
+    },
+    "notFound": {
+      "pageTitle": "404 — Page Not Found | Nima Khalili",
+      "code": "404",
+      "heading": "Page not found",
+      "message": "The requested page does not exist or has moved. Return to Nima Khalili's portfolio and resume.",
+      "backHome": "Go to Portfolio Home",
+      "viewProjects": "Browse Projects"
+    },
+    "footer": {
+      "copyright": "© 2026 Nima Khalili · nimakhalili.ir",
+      "builtNote": "Static site hosted on Cloudflare Pages",
+      "backToTop": "Back to top"
+    },
+    "dialog": {
+      "close": "Close",
+      "closeAria": "Close project architecture dialog",
+      "architectureHeading": "Architectural Breakdown",
+      "highlightsHeading": "Implementation Highlights",
+      "stackHeading": "Stack & Tooling",
+      "linksHeading": "External Links"
+    }
+  },
+  "fa": {
+    "nav": {
+      "skipToContent": "رفتن به محتوای اصلی",
+      "ariaLabel": "ناوبری اصلی",
+      "about": "درباره من",
+      "projects": "پروژه‌ها",
+      "education": "تحصیلات",
+      "skills": "مهارت‌ها",
+      "contact": "تماس"
+    },
+    "hero": {
+      "eyebrow": "پورتفولیو و رزومه",
+      "gpaLabel": "معدل مهندسی کامپیوتر شریف",
+      "gpaValue": "۱۸.۸۳ از ۲۰",
+      "rankLabel": "کنکور سراسری ۱۴۰۴",
+      "rankValue": "رتبه ۴۴ (۰.۰۳٪ برتر)",
+      "locationLabel": "موقعیت",
+      "photoAlt": "تصویر نیما خلیلی",
+      "credentialsLabel": "شاخص‌های کلیدی تحصیلی"
+    },
+    "actions": {
+      "langToggle": "English",
+      "langToggleAria": "تغییر زبان به انگلیسی",
+      "themeToggle": "پوسته",
+      "themeToDark": "تغییر به حالت تیره",
+      "themeToLight": "تغییر به حالت روشن",
+      "copyEmail": "کپی ایمیل",
+      "copyPhone": "کپی شماره",
+      "emailMe": "ایمیل",
+      "callMe": "تلفن",
+      "downloadResumeEn": "رزومه انگلیسی (PDF)",
+      "downloadResumeFa": "رزومه فارسی (PDF)",
+      "viewArch": "جزئیات و معماری",
+      "printResume": "چاپ رزومه",
+      "backHome": "بازگشت به خانه"
+    },
+    "filters": {
+      "ariaLabel": "فیلتر پروژه‌ها بر اساس دسته‌بندی",
+      "all": "همه",
+      "fullstack": "وب تمام‌استک",
+      "systems": "سیستم و بازی"
+    },
+    "projects": {
+      "eyebrow": "نمونه‌کارها",
+      "title": "پروژه‌های مهندسی",
+      "subtitle": "پلتفرم‌های وب عملیاتی و معماری نرم‌افزارهای دسکتاپ شیءگرا.",
+      "highlightsHeading": "دستاوردهای فنی",
+      "stackHeading": "فناوری‌ها",
+      "metricsHeading": "شاخص‌های کلیدی",
+      "emptyState": "پروژه‌ای در این دسته‌بندی یافت نشد."
+    },
+    "education": {
+      "eyebrow": "سوابق تحصیلی",
+      "title": "تحصیلات و افتخارات",
+      "subtitle": "تحصیل در رشته مهندسی کامپیوتر دانشگاه صنعتی شریف و رتبه‌های برتر علمی.",
+      "completedCoursework": "دروس تخصصی گذرانده‌شده",
+      "currentCoursework": "دروس در حال گذراندن (ترم جاری)",
+      "honorsHeading": "افتخارات و دستاوردها"
+    },
+    "skills": {
+      "eyebrow": "توانمندی‌ها",
+      "title": "مهارت‌های فنی و زبان‌ها",
+      "subtitle": "زبان‌های برنامه‌نویسی، ابزارهای توسعه وب و DevOps، مفاهیم مهندسی و زبان‌های گفتاری.",
+      "technicalHeading": "ماتریس مهارت‌های فنی",
+      "languagesHeading": "زبان‌ها"
+    },
+    "contact": {
+      "eyebrow": "ارتباط مستقیم",
+      "title": "راه‌های ارتباطی و پروفایل‌ها",
+      "subtitle": "کانال‌های تماس مستقیم، پروفایل‌های فنی و فایل‌های PDF رزومه.",
+      "directHeading": "تماس مستقیم",
+      "profilesHeading": "پروفایل‌ها و لینک‌ها",
+      "resumesHeading": "نسخه‌های PDF رزومه",
+      "emailLabel": "ایمیل",
+      "phoneLabel": "تلفن",
+      "telegramLabel": "تلگرام",
+      "websiteLabel": "وب‌سایت",
+      "githubLabel": "گیت‌هاب",
+      "linkedinLabel": "لینکدین",
+      "locationLabel": "موقعیت"
+    },
+    "status": {
+      "copied": "در حافظه کپی شد.",
+      "copiedEmail": "نشانی ایمیل در حافظه کپی شد.",
+      "copiedPhone": "شماره تماس در حافظه کپی شد.",
+      "copyFailed": "کپی ناموفق بود؛ لطفاً به‌صورت دستی کپی کنید.",
+      "filterCount": "نمایش {count} پروژه.",
+      "langChanged": "زبان به فارسی تغییر یافت.",
+      "themeChanged": "پوسته تغییر یافت."
+    },
+    "notFound": {
+      "pageTitle": "۴۰۴ — صفحه یافت نشد | نیما خلیلی",
+      "code": "۴۰۴",
+      "heading": "صفحه مورد نظر یافت نشد",
+      "message": "صفحه‌ای که به دنبال آن هستید وجود ندارد یا منتقل شده است. می‌توانید به صفحه اصلی پورتفولیو و رزومه نیما خلیلی بازگردید.",
+      "backHome": "بازگشت به صفحه اصلی",
+      "viewProjects": "مشاهده پروژه‌ها"
+    },
+    "footer": {
+      "copyright": "© ۱۴۰۵ نیما خلیلی · nimakhalili.ir",
+      "builtNote": "سایت استاتیک میزبانی‌شده روی Cloudflare Pages",
+      "backToTop": "بازگشت به بالا"
+    },
+    "dialog": {
+      "close": "بستن",
+      "closeAria": "بستن پنجره جزئیات معماری پروژه",
+      "architectureHeading": "جزئیات معماری",
+      "highlightsHeading": "نکات کلیدی پیاده‌سازی",
+      "stackHeading": "فناوری‌ها و ابزارها",
+      "linksHeading": "پیوندهای بیرونی"
+    }
+  }
+}

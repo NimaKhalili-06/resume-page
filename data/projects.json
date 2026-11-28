@@ -1,0 +1,301 @@
+[
+  {
+    "id": "janiran-platform",
+    "featured": true,
+    "category": "fullstack",
+    "categoryLabel": {
+      "en": "Full-Stack Web",
+      "fa": "وب تمام‌استک"
+    },
+    "year": {
+      "en": "2026",
+      "fa": "۱۴۰۵"
+    },
+    "status": {
+      "en": "Live Production",
+      "fa": "نسخه زنده (Production)"
+    },
+    "title": {
+      "en": "Janiran Platform",
+      "fa": "سامانه جانیران"
+    },
+    "subtitle": {
+      "en": "Full-Stack Career Assessment & Analytics Web Application",
+      "fa": "پلتفرم تحت وب استعدادیابی و هدایت شغلی"
+    },
+    "summary": {
+      "en": "Live production youth career-guidance and psychometric assessment platform on a Linux VPS, featuring a 45-endpoint REST API, 23-table PostgreSQL schema, 11 RBAC roles, and a 6-stage adaptive scoring engine evaluating 380 constructs.",
+      "fa": "پلتفرم عملیاتی و زنده استعدادیابی و هدایت شغلی نوجوانان و جوانان روی سرور لینوکس (VPS) با ۴۵ نقطه پایانی REST API، ۲۳ جدول PostgreSQL، ۱۱ نقش کاربری (RBAC) و موتور آزمون تطبیقی ۶ مرحله‌ای برای ارزیابی ۳۸۰ سازه."
+    },
+    "links": [
+      {
+        "type": "live",
+        "url": "https://janiranyt.ir",
+        "label": {
+          "en": "Live: janiranyt.ir",
+          "fa": "نسخه زنده: janiranyt.ir"
+        }
+      }
+    ],
+    "stack": [
+      "Next.js 16 (App Router)",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS",
+      "PostgreSQL 16",
+      "Drizzle ORM",
+      "Docker",
+      "Caddy",
+      "Recharts"
+    ],
+    "metrics": [
+      {
+        "value": "45",
+        "label": {
+          "en": "REST API Endpoints",
+          "fa": "نقطه پایانی REST API"
+        }
+      },
+      {
+        "value": "23",
+        "label": {
+          "en": "PostgreSQL Tables",
+          "fa": "جدول PostgreSQL"
+        }
+      },
+      {
+        "value": "11",
+        "label": {
+          "en": "RBAC User Roles",
+          "fa": "نقش کاربری (RBAC)"
+        }
+      },
+      {
+        "value": "380",
+        "label": {
+          "en": "Scored Constructs",
+          "fa": "سازه روان‌سنجی"
+        }
+      }
+    ],
+    "highlights": {
+      "en": [
+        "Architected, built (utilizing AI-assisted engineering workflows), and deployed a live production youth career-guidance and psychometric assessment platform on a Linux VPS.",
+        "Engineered a 45-endpoint REST API and 23-table PostgreSQL schema using Drizzle ORM, supporting 11 RBAC user roles, 5 dedicated management/analytics panels, authentication, and a block-based News CMS.",
+        "Implemented a 6-stage adaptive psychometric scoring engine evaluating 380 constructs with dynamic theoretical score bounds, interactive Recharts visual reports, IP rate limiting, and 8 end-to-end (E2E) test suites.",
+        "Containerized the production stack using a 4-stage non-root Dockerfile, dedicated database migrator service, Caddy reverse proxy (automatic Let's Encrypt HTTPS/HSTS), health checks, and one-command Bash deployment."
+      ],
+      "fa": [
+        "طراحی معماری، توسعه (با بهره‌گیری از ابزارهای توسعه هوشمند AI) و استقرار کامل پلتفرم عملیاتی و زنده روی سرور لینوکس (VPS).",
+        "پیاده‌سازی ۴۵ نقطه پایانی REST API و طراحی پایگاه داده PostgreSQL با ۲۳ جدول توسط Drizzle ORM با پشتیبانی از ۱۱ نقش کاربری (RBAC)، ۵ پنل مدیریتی و تحلیلی مجزا، احراز هویت و سیستم مدیریت محتوای خبری (CMS).",
+        "توسعه موتور آزمون تطبیقی ۶ مرحله‌ای و ارزیابی ۳۸۰ سازه با محاسبه پویای کران‌های نظری نمره، گزارش‌ها و نمودارهای تعاملی (Recharts)، محدودیت نرخ درخواست (Rate Limiting) و ۸ مجموعه تست سرتاسری (E2E).",
+        "کانتینرایز کردن کامل پروژه با Dockerfile چهارمرحله‌ای (اجرا با کاربر غیر‌root)، سرویس مجزای مایگریشن، ریورس‌پروکسی Caddy (صدور خودکار گواهی HTTPS/HSTS)، بررسی سلامت (Healthcheck) و اسکریپت استقرار خودکار Bash."
+      ]
+    },
+    "architectureSections": [
+      {
+        "id": "backend-data",
+        "title": {
+          "en": "API, Schema & Access Control",
+          "fa": "معماری API، پایگاه داده و کنترل دسترسی"
+        },
+        "points": {
+          "en": [
+            "45 REST API endpoints backed by a 23-table PostgreSQL 16 schema managed with Drizzle ORM.",
+            "11 RBAC user roles governing access across 5 dedicated management and analytics panels.",
+            "Built-in authentication and a block-based News CMS."
+          ],
+          "fa": [
+            "۴۵ نقطه پایانی REST API متصل به پایگاه داده PostgreSQL 16 با ۲۳ جدول و مدیریت‌شده با Drizzle ORM.",
+            "۱۱ نقش کاربری (RBAC) برای کنترل دسترسی در ۵ پنل مدیریتی و تحلیلی مجزا.",
+            "سیستم احراز هویت و مدیریت محتوای خبری (CMS) مبتنی بر بلوک."
+          ]
+        }
+      },
+      {
+        "id": "scoring-quality",
+        "title": {
+          "en": "Adaptive Scoring Engine & Verification",
+          "fa": "موتور آزمون تطبیقی و تضمین کیفیت"
+        },
+        "points": {
+          "en": [
+            "6-stage adaptive psychometric scoring engine evaluating 380 constructs with dynamic theoretical score bounds.",
+            "Interactive visual reports powered by Recharts.",
+            "IP rate limiting and 8 end-to-end (E2E) test suites."
+          ],
+          "fa": [
+            "موتور آزمون تطبیقی ۶ مرحله‌ای برای ارزیابی ۳۸۰ سازه با محاسبه پویای کران‌های نظری نمره.",
+            "گزارش‌ها و نمودارهای تعاملی با کتابخانه Recharts.",
+            "محدودیت نرخ درخواست (IP Rate Limiting) و ۸ مجموعه تست سرتاسری (E2E)."
+          ]
+        }
+      },
+      {
+        "id": "devops-infra",
+        "title": {
+          "en": "Containerized Linux VPS Deployment",
+          "fa": "کانتینرایزیشن و استقرار روی سرور لینوکس"
+        },
+        "points": {
+          "en": [
+            "4-stage non-root Dockerfile paired with a dedicated database migrator service and container health checks.",
+            "Caddy reverse proxy handling automatic Let's Encrypt HTTPS and HSTS.",
+            "Automated one-command Bash deployment workflow on a Linux VPS."
+          ],
+          "fa": [
+            "Dockerfile چهارمرحله‌ای با اجرای غیر‌root همراه با سرویس مجزای مایگریشن و بررسی سلامت (Healthcheck).",
+            "ریورس‌پروکسی Caddy برای صدور خودکار گواهی HTTPS (Let's Encrypt) و HSTS.",
+            "اسکریپت استقرار خودکار تک‌دستوری Bash روی سرور لینوکس (VPS)."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "plants-vs-zombies",
+    "featured": true,
+    "category": "systems",
+    "categoryLabel": {
+      "en": "Systems & Game",
+      "fa": "سیستم و بازی"
+    },
+    "year": {
+      "en": "2026",
+      "fa": "۱۴۰۴–۱۴۰۵"
+    },
+    "status": {
+      "en": "Academic Team Project",
+      "fa": "پروژه تیمی درس AP"
+    },
+    "title": {
+      "en": "Plants vs. Zombies",
+      "fa": "بازی Plants vs. Zombies"
+    },
+    "subtitle": {
+      "en": "2D Desktop Strategy Game (AP Course Team Project)",
+      "fa": "بازی استراتژیک دو‌بعدی دسکتاپ (پروژه تیمی درس AP)"
+    },
+    "summary": {
+      "en": "Full-featured Java/LibGDX desktop strategy game built with Gradle under strict MVC separation and Factory/Repository patterns, featuring 4 chapters, 3 mini-games, and crash-safe auto-save via a JVM shutdown hook.",
+      "fa": "نسخه کامل بازی دسکتاپ Plants vs. Zombies با Java، LibGDX و Gradle با جداسازی دقیق معماری MVC و الگوهای طراحی Factory و Repository، شامل ۴ فصل، ۳ مینی‌گیم و ذخیره‌سازی خودکار ایمن با JVM Shutdown Hook."
+    },
+    "links": [
+      {
+        "type": "repo",
+        "url": "https://hamgit.ir/dev.nimakhalili/group-45/-/tree/6d0ae732a5c8e4c7b6d7c6be33aec0fe8f5a35c0/",
+        "label": {
+          "en": "Source Code",
+          "fa": "کد پروژه"
+        }
+      }
+    ],
+    "stack": [
+      "Java",
+      "LibGDX",
+      "Gradle",
+      "OOP",
+      "MVC Architecture",
+      "Git"
+    ],
+    "metrics": [
+      {
+        "value": "MVC",
+        "label": {
+          "en": "Strict Layering",
+          "fa": "معماری سه‌لایه"
+        }
+      },
+      {
+        "value": "4",
+        "label": {
+          "en": "Playable Chapters",
+          "fa": "فصل قابل بازی"
+        }
+      },
+      {
+        "value": "3",
+        "label": {
+          "en": "Mini-Games",
+          "fa": "مینی‌گیم"
+        }
+      },
+      {
+        "value": "JVM Hook",
+        "label": {
+          "en": "Crash-Safe Save",
+          "fa": "ذخیره‌سازی ایمن"
+        }
+      }
+    ],
+    "highlights": {
+      "en": [
+        "Co-developed a full-featured Plants vs. Zombies desktop game in Java with LibGDX and Gradle, enforcing strict MVC separation (model, view, controller) and Factory/Repository design patterns.",
+        "Built real-time gameplay systems including tick-based game loops, 4 playable chapters, sun/wave/collision mechanics, quests, shop, greenhouse, leaderboard, and 3 playable mini-games (Vasebreaker, Wall-nut Bowling, I, Zombie).",
+        "Implemented persistent user profiles, session handling, and crash-safe auto-save serialization triggered through a JVM shutdown hook."
+      ],
+      "fa": [
+        "توسعه تیمی نسخه کامل بازی Plants vs. Zombies با زبان Java، فریم‌ورک LibGDX و Gradle همراه با جداسازی دقیق معماری MVC (model، view، controller) و الگوهای طراحی Factory و Repository.",
+        "پیاده‌سازی مکانیک‌های لحظه‌ای بازی شامل حلقه زمانی (Game Loop)، ۴ فصل مختلف، مدیریت امواج و برخوردها، ماموریت‌ها، فروشگاه، گلخانه، جدول امتیازات و ۳ مینی‌گیم قابل بازی (Vasebreaker، Wall-nut Bowling و I, Zombie).",
+        "پیاده‌سازی پروفایل کاربری، مدیریت نشست و ذخیره‌سازی خودکار و ایمن وضعیت بازی از طریق JVM Shutdown Hook برای حفظ اطلاعات هنگام خروج."
+      ]
+    },
+    "architectureSections": [
+      {
+        "id": "mvc-patterns",
+        "title": {
+          "en": "MVC Separation & Design Patterns",
+          "fa": "جداسازی MVC و الگوهای طراحی"
+        },
+        "points": {
+          "en": [
+            "Strict MVC separation isolating model, view, and controller packages across the Java + LibGDX codebase.",
+            "Factory and Repository design patterns for entity creation and structured state management.",
+            "Gradle build configuration and collaborative Git workflow."
+          ],
+          "fa": [
+            "جداسازی دقیق معماری MVC در قالب لایه‌های model، view و controller در کدبیس Java و LibGDX.",
+            "استفاده از الگوهای طراحی Factory و Repository برای ساخت موجودیت‌ها و مدیریت داده‌ها.",
+            "پیکربندی بیلد با Gradle و توسعه تیمی با Git."
+          ]
+        }
+      },
+      {
+        "id": "gameplay-modes",
+        "title": {
+          "en": "Real-Time Gameplay & Mini-Games",
+          "fa": "مکانیک‌های لحظه‌ای و مینی‌گیم‌ها"
+        },
+        "points": {
+          "en": [
+            "Tick-based game loop driving 4 playable chapters alongside sun economy, wave spawning, and collision mechanics.",
+            "Progression systems: quests, shop, greenhouse, and leaderboard.",
+            "3 playable mini-games: Vasebreaker, Wall-nut Bowling, and I, Zombie."
+          ],
+          "fa": [
+            "حلقه زمانی (Game Loop) برای اجرای ۴ فصل مختلف همراه با سیستم خورشید، مدیریت امواج و برخوردها.",
+            "بخش‌های جانبی شامل ماموریت‌ها، فروشگاه، گلخانه و جدول امتیازات.",
+            "۳ مینی‌گیم قابل بازی: Vasebreaker، Wall-nut Bowling و I, Zombie."
+          ]
+        }
+      },
+      {
+        "id": "persistence-lifecycle",
+        "title": {
+          "en": "Profiles, Sessions & Shutdown Safety",
+          "fa": "پروفایل کاربری، نشست و پایداری داده"
+        },
+        "points": {
+          "en": [
+            "Persistent user profiles and session handling across game runs.",
+            "Crash-safe auto-save serialization triggered via a JVM shutdown hook to preserve progress on exit."
+          ],
+          "fa": [
+            "پروفایل کاربری ماندگار و مدیریت نشست بین اجراهای مختلف.",
+            "ذخیره‌سازی خودکار و ایمن وضعیت بازی از طریق JVM Shutdown Hook برای حفظ اطلاعات هنگام خروج."
+          ]
+        }
+      }
+    ]
+  }
+]

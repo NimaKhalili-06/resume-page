@@ -1,0 +1,118 @@
+@layer components {
+  .container {
+    inline-size: min(100% - 2 * var(--space-md), var(--container-max));
+    margin-inline: auto;
+  }
+
+  .section {
+    padding-block: clamp(2.25rem, 1.5rem + 2.5vi, 4rem);
+    border-block-start: 1px solid var(--color-border);
+  }
+
+  .section--hero {
+    border-block-start: none;
+    padding-block-start: clamp(1.75rem, 1.25rem + 2vi, 3.25rem);
+  }
+
+  .section-header {
+    display: grid;
+    gap: var(--space-xs);
+    margin-block-end: var(--space-xl);
+    max-inline-size: var(--measure);
+  }
+
+  .section-header h2 {
+    font-size: var(--text-2xl);
+    letter-spacing: -0.015em;
+  }
+
+  .section-subtitle {
+    color: var(--color-text-secondary);
+    font-size: var(--text-base);
+  }
+
+  .hero__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-xl);
+    align-items: center;
+  }
+
+  .hero__content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-md);
+    min-inline-size: 0;
+    overflow-wrap: anywhere;
+  }
+
+  @media (min-width: 48rem) {
+    .hero__grid {
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: var(--space-2xl);
+    }
+  }
+
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+    gap: var(--space-lg);
+    align-items: stretch;
+  }
+
+  .project-card {
+    container: project-card / inline-size;
+    min-inline-size: 0;
+  }
+
+  .project-metrics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-xs);
+  }
+
+  @container project-card (inline-size > 30rem) {
+    .project-metrics {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  .education-list {
+    display: grid;
+    gap: var(--space-lg);
+  }
+
+  .coursework-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: var(--space-md);
+  }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: var(--space-md);
+  }
+
+  .spoken-languages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: var(--space-md);
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr));
+    gap: var(--space-lg);
+  }
+
+  .hero__grid > *,
+  .projects-grid > *,
+  .education-list > *,
+  .skills-grid > *,
+  .contact-grid > *,
+  .spoken-languages > *,
+  .coursework-grid > * {
+    min-inline-size: 0;
+  }
+}

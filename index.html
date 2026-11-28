@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="./scripts/theme-init.js"></script>
+  <meta name="theme-color" content="#1e3a5f">
+  <title>Nima Khalili — Portfolio &amp; Resume</title>
+  <meta name="description" content="Personal portfolio and resume of Nima Khalili, Computer Engineering undergraduate at Sharif University of Technology (GPA 18.83/20.00, Konkoor Rank 44). Full-stack web and Java/LibGDX projects.">
+  <link rel="canonical" href="https://nimakhalili.ir/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nimakhalili.ir/">
+  <meta property="og:title" content="Nima Khalili — Portfolio &amp; Resume">
+  <meta property="og:description" content="Computer Engineering undergraduate at Sharif University of Technology. Full-stack web (Next.js, PostgreSQL, Docker) and Java/LibGDX engineering portfolio.">
+  <meta property="og:image" content="https://nimakhalili.ir/assets/images/nima-portrait-560.jpg">
+  <meta property="og:image:width" content="560">
+  <meta property="og:image:height" content="560">
+  <meta property="og:image:alt" content="Portrait of Nima Khalili">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fa_IR">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Nima Khalili — Portfolio &amp; Resume">
+  <meta name="twitter:description" content="Computer Engineering student at Sharif University of Technology — web development &amp; systems portfolio.">
+  <meta name="twitter:image" content="https://nimakhalili.ir/assets/images/nima-portrait-560.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/images/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="./site.webmanifest">
+
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/Vazirmatn.woff2" crossorigin>
+
+  <link rel="stylesheet" href="./styles/tokens.css">
+  <link rel="stylesheet" href="./styles/base.css">
+  <link rel="stylesheet" href="./styles/layout.css">
+  <link rel="stylesheet" href="./styles/components.css">
+  <link rel="stylesheet" href="./styles/print.css" media="print">
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://nimakhalili.ir/#person","name":"Nima Khalili","alternateName":"نیما خلیلی","url":"https://nimakhalili.ir/","image":"https://nimakhalili.ir/assets/images/nima-portrait-560.jpg","jobTitle":"Computer Engineering Student — Sharif University of Technology | Web Development \u0026 Aspiring AI Engineer","email":"mailto:dev.nimakhalili@gmail.com","telephone":"tel:+989960151721","address":{"@type":"PostalAddress","addressLocality":"Tehran","addressCountry":"IR"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Sharif University of Technology"},{"@type":"HighSchool","name":"Shahid Babaei High School (NODET / Sampad)"}],"sameAs":["https://github.com/NimaKhalili-06","https://www.linkedin.com/in/nimakhalili/","https://t.me/nimakh06"]},{"@type":"WebSite","@id":"https://nimakhalili.ir/#website","url":"https://nimakhalili.ir/","name":"Nima Khalili — Portfolio \u0026 Resume","inLanguage":["en","fa"],"author":{"@id":"https://nimakhalili.ir/#person"}}]}</script>
+</head>
+<body id="top">
+  <a class="skip-link visually-hidden" href="#main-content" data-i18n="nav.skipToContent">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-brand" href="#top">
+        <img src="./assets/images/favicon.svg" alt="" width="32" height="32" aria-hidden="true">
+        <span data-profile-field="identity.name">Nima Khalili</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation" data-i18n-aria-label="nav.ariaLabel">
+        <ul class="site-nav__list">
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button"
+                id="lang-toggle"
+                class="btn btn-ghost btn-sm"
+                lang="fa"
+                dir="rtl"
+                data-i18n="actions.langToggle"
+                data-i18n-aria-label="actions.langToggleAria"
+                aria-label="Switch language to Persian">فارسی</button>
+        <button type="button"
+                id="theme-toggle"
+                class="btn btn-ghost btn-sm"
+                aria-pressed="false"
+                data-i18n-aria-label="actions.themeToDark"
+                aria-label="Switch to dark theme">
+          <svg class="theme-icon theme-icon--to-dark" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="theme-icon theme-icon--to-light" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/>
+            <path d="M12 20v2"/>
+            <path d="m4.93 4.93 1.41 1.41"/>
+            <path d="m17.66 17.66 1.41 1.41"/>
+            <path d="M2 12h2"/>
+            <path d="M20 12h2"/>
+            <path d="m6.34 17.66-1.41 1.41"/>
+            <path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+          <span data-i18n="actions.themeToggle">Theme</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section id="about" class="section section--hero" aria-labelledby="hero-name">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content">
+            <p class="eyebrow" data-i18n="hero.eyebrow">Portfolio &amp; Resume</p>
+            <h1 id="hero-name" class="hero__title" data-profile-field="identity.name">Nima Khalili</h1>
+            <p class="hero__headline" data-profile-field="identity.headline">Computer Engineering Student — Sharif University of Technology | Web Development &amp; Aspiring AI Engineer</p>
+            <p class="availability-pill" data-profile-field="identity.availability">Open to Internship &amp; Junior Roles (Software Engineering, Web Development, AI Engineering)</p>
+            <p class="hero__summary" data-profile-field="identity.summary">Computer Engineering undergraduate at Sharif University of Technology (GPA: 18.83/20; Rank 44 in the 2025 National Entrance Exam) with strong foundations in software engineering, object-oriented design, and mathematics. Experienced in shipping a live production full-stack web platform with Next.js, PostgreSQL, and Docker alongside Java/LibGDX desktop systems. Seeking an Internship or Junior role in Software Engineering, Web Development, or AI Engineering.</p>
+            <div class="hero__actions">
+              <a class="btn btn-primary" href="./assets/docs/Nima_Khalili_Resume.pdf" download="Nima_Khalili_Resume.pdf" data-i18n="actions.downloadResumeEn">Resume PDF (EN)</a>
+              <a class="btn btn-secondary" href="./assets/docs/NimaKhalili.pdf" download="NimaKhalili.pdf" data-i18n="actions.downloadResumeFa">Resume PDF (FA)</a>
+              <a class="btn btn-ghost" href="#contact" data-i18n="nav.contact">Contact</a>
+            </div>
+          </div>
+
+          <figure class="hero__media">
+            <div class="hero__portrait-frame">
+              <picture>
+                <source type="image/avif"
+                        srcset="./assets/images/nima-portrait-280.avif 280w, ./assets/images/nima-portrait-560.avif 560w"
+                        sizes="(max-width: 48rem) 220px, 280px">
+                <source type="image/webp"
+                        srcset="./assets/images/nima-portrait-280.webp 280w, ./assets/images/nima-portrait-560.webp 560w"
+                        sizes="(max-width: 48rem) 220px, 280px">
+                <img src="./assets/images/nima-portrait-280.jpg"
+                     srcset="./assets/images/nima-portrait-280.jpg 280w, ./assets/images/nima-portrait-560.jpg 560w"
+                     sizes="(max-width: 48rem) 220px, 280px"
+                     alt="Portrait of Nima Khalili"
+                     data-i18n-alt="hero.photoAlt"
+                     width="280"
+                     height="280"
+                     fetchpriority="high"
+                     loading="eager"
+                     decoding="async"
+                     class="hero__portrait">
+              </picture>
+            </div>
+          </figure>
+        </div>
+
+        <h2 id="hero-credentials-heading" class="visually-hidden" data-i18n="hero.credentialsLabel">Key academic highlights</h2>
+        <dl class="hero-credentials" aria-labelledby="hero-credentials-heading">
+          <div class="hero-credential">
+            <dt data-i18n="hero.gpaLabel">Sharif CE GPA</dt>
+            <dd data-i18n="hero.gpaValue">18.83/20.00</dd>
+          </div>
+          <div class="hero-credential">
+            <dt data-i18n="hero.rankLabel">Konkoor 2025</dt>
+            <dd data-i18n="hero.rankValue">Rank 44 (Top 0.03%)</dd>
+          </div>
+          <div class="hero-credential">
+            <dt data-i18n="hero.locationLabel">Location</dt>
+            <dd data-profile-field="identity.location">Tehran, Iran</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow" data-i18n="projects.eyebrow">Selected Work</p>
+          <h2 id="projects-heading" data-i18n="projects.title">Engineering Projects</h2>
+          <p class="section-subtitle" data-i18n="projects.subtitle">Production web systems and object-oriented desktop architecture.</p>
+        </header>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category" data-i18n-aria-label="filters.ariaLabel">
+          <button type="button" class="filter-btn" data-project-filter="all" aria-pressed="true" data-i18n="filters.all">All</button>
+          <button type="button" class="filter-btn" data-project-filter="fullstack" aria-pressed="false" data-i18n="filters.fullstack">Full-Stack Web</button>
+          <button type="button" class="filter-btn" data-project-filter="systems" aria-pressed="false" data-i18n="filters.systems">Systems &amp; Game</button>
+        </div>
+
+        <p id="projects-status" class="visually-hidden" aria-live="polite" aria-atomic="true"></p>
+
+        <div id="projects-grid" class="projects-grid">
+          <!-- BUILD:PROJECTS_SSR_START -->
+<article class="project-card" data-project-id="janiran-platform" data-category="fullstack"><header class="project-card__header"><div class="project-card__meta"><span class="badge">Full-Stack Web</span><span class="badge badge-muted">Live Production</span><span class="project-year">2026</span></div><h3 class="project-card__title">Janiran Platform</h3><p class="project-card__subtitle">Full-Stack Career Assessment &amp; Analytics Web Application</p></header><p class="project-card__summary">Live production youth career-guidance and psychometric assessment platform on a Linux VPS, featuring a 45-endpoint REST API, 23-table PostgreSQL schema, 11 RBAC roles, and a 6-stage adaptive scoring engine evaluating 380 constructs.</p><dl class="project-metrics"><div class="project-metric"><dt>REST API Endpoints</dt><dd>45</dd></div><div class="project-metric"><dt>PostgreSQL Tables</dt><dd>23</dd></div><div class="project-metric"><dt>RBAC User Roles</dt><dd>11</dd></div><div class="project-metric"><dt>Scored Constructs</dt><dd>380</dd></div></dl><ul class="project-highlights"><li>Architected, built (utilizing AI-assisted engineering workflows), and deployed a live production youth career-guidance and psychometric assessment platform on a Linux VPS.</li><li>Engineered a 45-endpoint REST API and 23-table PostgreSQL schema using Drizzle ORM, supporting 11 RBAC user roles, 5 dedicated management/analytics panels, authentication, and a block-based News CMS.</li><li>Implemented a 6-stage adaptive psychometric scoring engine evaluating 380 constructs with dynamic theoretical score bounds, interactive Recharts visual reports, IP rate limiting, and 8 end-to-end (E2E) test suites.</li><li>Containerized the production stack using a 4-stage non-root Dockerfile, dedicated database migrator service, Caddy reverse proxy (automatic Let&#x27;s Encrypt HTTPS/HSTS), health checks, and one-command Bash deployment.</li></ul><ul class="tag-list"><li class="tag" dir="ltr" lang="en">Next.js 16 (App Router)</li><li class="tag" dir="ltr" lang="en">React 19</li><li class="tag" dir="ltr" lang="en">TypeScript</li><li class="tag" dir="ltr" lang="en">Tailwind CSS</li><li class="tag" dir="ltr" lang="en">PostgreSQL 16</li><li class="tag" dir="ltr" lang="en">Drizzle ORM</li><li class="tag" dir="ltr" lang="en">Docker</li><li class="tag" dir="ltr" lang="en">Caddy</li><li class="tag" dir="ltr" lang="en">Recharts</li></ul><footer class="project-card__actions"><button type="button" class="btn btn-primary" data-open-arch="janiran-platform" data-i18n="actions.viewArch">Architecture &amp; Details</button><a class="btn btn-secondary" href="https://janiranyt.ir" target="_blank" rel="noopener noreferrer" dir="ltr" lang="en">Live: janiranyt.ir</a></footer></article>
+<article class="project-card" data-project-id="plants-vs-zombies" data-category="systems"><header class="project-card__header"><div class="project-card__meta"><span class="badge">Systems &amp; Game</span><span class="badge badge-muted">Academic Team Project</span><span class="project-year">2026</span></div><h3 class="project-card__title">Plants vs. Zombies</h3><p class="project-card__subtitle">2D Desktop Strategy Game (AP Course Team Project)</p></header><p class="project-card__summary">Full-featured Java/LibGDX desktop strategy game built with Gradle under strict MVC separation and Factory/Repository patterns, featuring 4 chapters, 3 mini-games, and crash-safe auto-save via a JVM shutdown hook.</p><dl class="project-metrics"><div class="project-metric"><dt>Strict Layering</dt><dd>MVC</dd></div><div class="project-metric"><dt>Playable Chapters</dt><dd>4</dd></div><div class="project-metric"><dt>Mini-Games</dt><dd>3</dd></div><div class="project-metric"><dt>Crash-Safe Save</dt><dd>JVM Hook</dd></div></dl><ul class="project-highlights"><li>Co-developed a full-featured Plants vs. Zombies desktop game in Java with LibGDX and Gradle, enforcing strict MVC separation (model, view, controller) and Factory/Repository design patterns.</li><li>Built real-time gameplay systems including tick-based game loops, 4 playable chapters, sun/wave/collision mechanics, quests, shop, greenhouse, leaderboard, and 3 playable mini-games (Vasebreaker, Wall-nut Bowling, I, Zombie).</li><li>Implemented persistent user profiles, session handling, and crash-safe auto-save serialization triggered through a JVM shutdown hook.</li></ul><ul class="tag-list"><li class="tag" dir="ltr" lang="en">Java</li><li class="tag" dir="ltr" lang="en">LibGDX</li><li class="tag" dir="ltr" lang="en">Gradle</li><li class="tag" dir="ltr" lang="en">OOP</li><li class="tag" dir="ltr" lang="en">MVC Architecture</li><li class="tag" dir="ltr" lang="en">Git</li></ul><footer class="project-card__actions"><button type="button" class="btn btn-primary" data-open-arch="plants-vs-zombies" data-i18n="actions.viewArch">Architecture &amp; Details</button><a class="btn btn-secondary" href="https://hamgit.ir/dev.nimakhalili/group-45/-/tree/6d0ae732a5c8e4c7b6d7c6be33aec0fe8f5a35c0/" target="_blank" rel="noopener noreferrer" dir="ltr" lang="en">Source Code</a></footer></article>
+<!-- BUILD:PROJECTS_SSR_END -->
+        </div>
+
+        <p id="projects-empty" class="projects-empty" hidden data-i18n="projects.emptyState">No projects match this filter.</p>
+
+        <template id="project-card-tpl">
+          <article class="project-card" data-project-id="" data-category="">
+            <header class="project-card__header">
+              <div class="project-card__meta">
+                <span class="badge" data-tpl="categoryLabel"></span>
+                <span class="badge badge-muted" data-tpl="status"></span>
+                <span class="project-year" data-tpl="year"></span>
+              </div>
+              <h3 class="project-card__title" data-tpl="title"></h3>
+              <p class="project-card__subtitle" data-tpl="subtitle"></p>
+            </header>
+            <p class="project-card__summary" data-tpl="summary"></p>
+            <dl class="project-metrics" data-tpl="metrics"></dl>
+            <ul class="project-highlights" data-tpl="highlights"></ul>
+            <ul class="tag-list" data-tpl="stack"></ul>
+            <footer class="project-card__actions">
+              <button type="button" class="btn btn-primary" data-open-arch="" data-i18n="actions.viewArch">Architecture &amp; Details</button>
+            </footer>
+          </article>
+        </template>
+
+        <dialog id="project-dialog" class="project-dialog" aria-labelledby="project-dialog-title" closedby="any">
+          <div class="project-dialog__surface">
+            <header class="project-dialog__header">
+              <div class="project-dialog__meta">
+                <span id="project-dialog-category" class="badge"></span>
+                <span id="project-dialog-status" class="badge badge-muted"></span>
+                <span id="project-dialog-year" class="project-year"></span>
+              </div>
+              <h2 id="project-dialog-title" class="project-dialog__title"></h2>
+              <p id="project-dialog-subtitle" class="project-dialog__subtitle"></p>
+              <button type="button"
+                      id="project-dialog-close"
+                      class="btn btn-ghost btn-sm project-dialog__close"
+                      data-i18n-aria-label="dialog.closeAria"
+                      aria-label="Close project architecture dialog"
+                      autofocus>
+                <span data-i18n="dialog.close">Close</span>
+              </button>
+            </header>
+
+            <div class="project-dialog__body">
+              <p id="project-dialog-summary" class="project-dialog__summary"></p>
+              <dl id="project-dialog-metrics" class="project-metrics"></dl>
+
+              <section class="project-dialog__section">
+                <h3 data-i18n="dialog.architectureHeading">Architectural Breakdown</h3>
+                <div id="project-dialog-arch" class="project-dialog__arch-list"></div>
+              </section>
+
+              <section class="project-dialog__section">
+                <h3 data-i18n="dialog.highlightsHeading">Implementation Highlights</h3>
+                <ul id="project-dialog-highlights" class="project-highlights"></ul>
+              </section>
+
+              <section class="project-dialog__section">
+                <h3 data-i18n="dialog.stackHeading">Stack &amp; Tooling</h3>
+                <ul id="project-dialog-stack" class="tag-list"></ul>
+              </section>
+            </div>
+
+            <footer class="project-dialog__footer">
+              <h3 class="visually-hidden" data-i18n="dialog.linksHeading">External Links</h3>
+              <div id="project-dialog-links" class="project-dialog__links"></div>
+            </footer>
+          </div>
+        </dialog>
+      </div>
+    </section>
+
+    <section id="education" class="section" aria-labelledby="education-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow" data-i18n="education.eyebrow">Academic Background</p>
+          <h2 id="education-heading" data-i18n="education.title">Education &amp; Honors</h2>
+          <p class="section-subtitle" data-i18n="education.subtitle">Computer Engineering at Sharif University of Technology and national academic distinctions.</p>
+        </header>
+
+        <div class="education-list timeline" data-profile-list="education">
+          <article class="timeline-item" data-edu-id="sharif-ce">
+            <div class="timeline-item__header">
+              <div>
+                <h3 class="timeline-item__title" data-edu-field="institution">Sharif University of Technology</h3>
+                <p class="timeline-item__degree" data-edu-field="degree">B.Sc. in Computer Engineering — GPA: 18.83/20.00 (Semesters 1 &amp; 2)</p>
+              </div>
+              <div class="timeline-item__meta">
+                <span data-edu-field="period">Sep 2025 – Present</span>
+                <span aria-hidden="true">·</span>
+                <span data-edu-field="location">Tehran, Iran</span>
+              </div>
+            </div>
+
+            <div class="coursework-grid">
+              <div class="coursework-group">
+                <h4 data-i18n="education.completedCoursework">Completed Coursework</h4>
+                <ul class="coursework-list" data-edu-field="completedCoursework">
+                  <li>Fundamentals of Programming (C)</li>
+                  <li>Advanced Programming (Java)</li>
+                  <li>Discrete Structures</li>
+                  <li>Digital Logic</li>
+                </ul>
+              </div>
+              <div class="coursework-group">
+                <h4 data-i18n="education.currentCoursework">Current Coursework</h4>
+                <ul class="coursework-list" data-edu-field="currentCoursework">
+                  <li>Data Structures &amp; Algorithms</li>
+                  <li>Linear Algebra</li>
+                  <li>Engineering Probability &amp; Statistics</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-edu-id="shahid-babaei-nodet">
+            <div class="timeline-item__header">
+              <div>
+                <h3 class="timeline-item__title" data-edu-field="institution">Shahid Babaei High School (NODET / Sampad)</h3>
+                <p class="timeline-item__degree" data-edu-field="degree">High School Diploma in Mathematics &amp; Physics (National Organization for Development of Exceptional Talents)</p>
+              </div>
+              <div class="timeline-item__meta">
+                <span data-edu-field="period">Graduated 2025</span>
+                <span aria-hidden="true">·</span>
+                <span data-edu-field="location">Iran</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="honors-subsection">
+          <h3 id="honors-heading" data-i18n="education.honorsHeading">Honors &amp; Awards</h3>
+          <ul class="honors-list" data-profile-list="honors">
+            <li class="honor-card" data-honor-id="konkoor-2025">
+              <span class="badge" data-honor-field="badge">Rank 44 · Top 0.03%</span>
+              <p data-honor-field="title">Ranked 44th (Top 0.03%) among ~150,000+ participants in the Iranian National University Entrance Exam (Konkoor), Mathematics &amp; Physics (2025).</p>
+            </li>
+            <li class="honor-card" data-honor-id="chemistry-olympiad">
+              <span class="badge" data-honor-field="badge">National Olympiad Qualifier</span>
+              <p data-honor-field="title">First-Stage Qualifier, Iranian National Chemistry Olympiad (10th Grade, NODET).</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow" data-i18n="skills.eyebrow">Capabilities</p>
+          <h2 id="skills-heading" data-i18n="skills.title">Technical Skills &amp; Languages</h2>
+          <p class="section-subtitle" data-i18n="skills.subtitle">Core programming languages, full-stack tooling, DevOps workflow, and spoken languages.</p>
+        </header>
+
+        <div class="skills-subsection">
+          <h3 data-i18n="skills.technicalHeading">Technical Matrix</h3>
+          <div class="skills-grid" data-profile-list="skills">
+            <article class="skill-group" data-skill-group="languages">
+              <h4 class="skill-group__title" data-skill-label="languages">Core Languages</h4>
+              <ul class="tag-list" data-skill-items="languages">
+                <li class="tag" dir="ltr" lang="en">Java</li>
+                <li class="tag" dir="ltr" lang="en">Python</li>
+                <li class="tag" dir="ltr" lang="en">C</li>
+                <li class="tag" dir="ltr" lang="en">PHP</li>
+                <li class="tag" dir="ltr" lang="en">HTML5</li>
+                <li class="tag" dir="ltr" lang="en">CSS3</li>
+              </ul>
+            </article>
+
+            <article class="skill-group" data-skill-group="web-databases">
+              <h4 class="skill-group__title" data-skill-label="web-databases">Web &amp; Databases (Hands-on)</h4>
+              <ul class="tag-list" data-skill-items="web-databases">
+                <li class="tag" dir="ltr" lang="en">Next.js (App Router)</li>
+                <li class="tag" dir="ltr" lang="en">React</li>
+                <li class="tag" dir="ltr" lang="en">TypeScript</li>
+                <li class="tag" dir="ltr" lang="en">Tailwind CSS</li>
+                <li class="tag" dir="ltr" lang="en">REST APIs</li>
+                <li class="tag" dir="ltr" lang="en">PostgreSQL</li>
+                <li class="tag" dir="ltr" lang="en">Drizzle ORM</li>
+              </ul>
+            </article>
+
+            <article class="skill-group" data-skill-group="devops-tools">
+              <h4 class="skill-group__title" data-skill-label="devops-tools">DevOps &amp; Tools</h4>
+              <ul class="tag-list" data-skill-items="devops-tools">
+                <li class="tag" dir="ltr" lang="en">Git</li>
+                <li class="tag" dir="ltr" lang="en">GitHub</li>
+                <li class="tag" dir="ltr" lang="en">Gradle</li>
+                <li class="tag" dir="ltr" lang="en">Docker</li>
+                <li class="tag" dir="ltr" lang="en">Docker Compose</li>
+                <li class="tag" dir="ltr" lang="en">Caddy</li>
+                <li class="tag" dir="ltr" lang="en">Linux VPS Deployment</li>
+              </ul>
+            </article>
+
+            <article class="skill-group" data-skill-group="concepts">
+              <h4 class="skill-group__title" data-skill-label="concepts">Core Concepts</h4>
+              <ul class="tag-list" data-skill-items="concepts">
+                <li class="tag" dir="ltr" lang="en">OOP</li>
+                <li class="tag" dir="ltr" lang="en">MVC &amp; Design Patterns</li>
+                <li class="tag" dir="ltr" lang="en">Data Structures &amp; Algorithms</li>
+                <li class="tag" dir="ltr" lang="en">RBAC</li>
+                <li class="tag" dir="ltr" lang="en">AI-Assisted Engineering</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <div class="skills-subsection">
+          <h3 data-i18n="skills.languagesHeading">Spoken Languages</h3>
+          <dl class="spoken-languages" data-profile-list="spokenLanguages">
+            <div class="spoken-language" data-spoken-id="persian">
+              <dt data-spoken-field="name">Persian</dt>
+              <dd data-spoken-field="level">Native</dd>
+            </div>
+            <div class="spoken-language" data-spoken-id="english">
+              <dt data-spoken-field="name">English</dt>
+              <dd data-spoken-field="level">Upper-Intermediate (Strong Technical Reading &amp; Documentation Proficiency)</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow" data-i18n="contact.eyebrow">Get in Touch</p>
+          <h2 id="contact-heading" data-i18n="contact.title">Contact &amp; Profiles</h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle">Direct channels, developer profiles, and downloadable resume PDFs.</p>
+        </header>
+
+        <div class="contact-grid">
+          <article class="contact-card">
+            <h3 data-i18n="contact.directHeading">Direct Contact</h3>
+            <div class="contact-list">
+              <div class="contact-row">
+                <div class="contact-row__info">
+                  <span class="contact-row__label" data-i18n="contact.emailLabel">Email</span>
+                  <a class="contact-value" href="mailto:dev.nimakhalili@gmail.com" dir="ltr" lang="en">dev.nimakhalili@gmail.com</a>
+                </div>
+                <button type="button"
+                        class="btn btn-ghost btn-sm"
+                        data-copy-value="dev.nimakhalili@gmail.com"
+                        data-copy-kind="email"
+                        data-i18n="actions.copyEmail">Copy email</button>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-row__info">
+                  <span class="contact-row__label" data-i18n="contact.phoneLabel">Phone</span>
+                  <a class="contact-value" href="tel:+989960151721" dir="ltr">+98 996 015 1721</a>
+                </div>
+                <button type="button"
+                        class="btn btn-ghost btn-sm"
+                        data-copy-value="+98 996 015 1721"
+                        data-copy-kind="phone"
+                        data-i18n="actions.copyPhone">Copy phone</button>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-row__info">
+                  <span class="contact-row__label" data-i18n="contact.locationLabel">Location</span>
+                  <span class="contact-value" data-profile-field="identity.location">Tehran, Iran</span>
+                </div>
+              </div>
+            </div>
+            <p id="copy-status" class="copy-status" role="status" aria-live="polite" aria-atomic="true"></p>
+          </article>
+
+          <article class="contact-card">
+            <h3 data-i18n="contact.profilesHeading">Profiles &amp; Links</h3>
+            <div class="contact-list">
+              <div class="contact-row">
+                <div class="contact-row__info">
+                  <span class="contact-row__label" data-i18n="contact.githubLabel">GitHub</span>
+                  <a class="contact-value" href="https://github.com/NimaKhalili-06" target="_blank" rel="noopener noreferrer" dir="ltr" lang="en">github.com/NimaKhalili-06</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-row__info">
+                  <span class="contact-row__label" data-i18n="contact.linkedinLabel">LinkedIn</span>
+                  <a class="contact-value" href="https://www.linkedin.com/in/nimakhalili/" target="_blank" rel="noopener noreferrer" dir="ltr" lang="en">linkedin.com/in/nimakhalili</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-row__info">
+                  <span class="contact-row__label" data-i18n="contact.telegramLabel">Telegram</span>
+                  <a class="contact-value" href="https://t.me/nimakh06" target="_blank" rel="noopener noreferrer" dir="ltr" lang="en">@nimakh06</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-row__info">
+                  <span class="contact-row__label" data-i18n="contact.websiteLabel">Website</span>
+                  <a class="contact-value" href="https://nimakhalili.ir" target="_blank" rel="noopener noreferrer" dir="ltr" lang="en">nimakhalili.ir</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="contact-card">
+            <h3 data-i18n="contact.resumesHeading">Resume Documents</h3>
+            <div class="resume-actions">
+              <a class="btn btn-primary" href="./assets/docs/Nima_Khalili_Resume.pdf" download="Nima_Khalili_Resume.pdf" data-i18n="actions.downloadResumeEn">Resume PDF (EN)</a>
+              <a class="btn btn-secondary" href="./assets/docs/NimaKhalili.pdf" download="NimaKhalili.pdf" data-i18n="actions.downloadResumeFa">Resume PDF (FA)</a>
+              <button type="button" id="print-resume-btn" class="btn btn-ghost no-print" data-i18n="actions.printResume">Print Resume</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p data-i18n="footer.copyright">© 2026 Nima Khalili · nimakhalili.ir</p>
+      <p class="text-muted" data-i18n="footer.builtNote">Static site hosted on Cloudflare Pages</p>
+      <a class="site-footer__top" href="#top" data-i18n="footer.backToTop">Back to top</a>
+    </div>
+  </footer>
+  <script type="module" src="./scripts/main.js"></script>
+</body>
+</html>

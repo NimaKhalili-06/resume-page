@@ -1,0 +1,256 @@
+{
+  "identity": {
+    "name": {
+      "en": "Nima Khalili",
+      "fa": "نیما خلیلی"
+    },
+    "headline": {
+      "en": "Computer Engineering Student — Sharif University of Technology | Web Development & Aspiring AI Engineer",
+      "fa": "دانشجوی مهندسی کامپیوتر دانشگاه صنعتی شریف | توسعه‌دهنده وب و علاقه‌مند به مهندسی هوش مصنوعی"
+    },
+    "location": {
+      "en": "Tehran, Iran",
+      "fa": "تهران، ایران"
+    },
+    "availability": {
+      "en": "Open to Internship & Junior Roles (Software Engineering, Web Development, AI Engineering)",
+      "fa": "آماده همکاری در موقعیت کارآموزی یا برنامه‌نویس جونیور (مهندسی نرم‌افزار، توسعه وب و هوش مصنوعی)"
+    },
+    "summary": {
+      "en": "Computer Engineering undergraduate at Sharif University of Technology (GPA: 18.83/20; Rank 44 in the 2025 National Entrance Exam) with strong foundations in software engineering, object-oriented design, and mathematics. Experienced in shipping a live production full-stack web platform with Next.js, PostgreSQL, and Docker alongside Java/LibGDX desktop systems. Seeking an Internship or Junior role in Software Engineering, Web Development, or AI Engineering.",
+      "fa": "دانشجوی کارشناسی مهندسی کامپیوتر در دانشگاه صنعتی شریف (معدل ۱۸.۸۳ از ۲۰ در سال اول؛ رتبه ۴۴ کنکور سراسری ۱۴۰۴) با پایه قوی در مهندسی نرم‌افزار، برنامه‌نویسی شیءگرا و مباحث ریاضی. دارای تجربه عملی در طراحی، توسعه و استقرار کامل یک پلتفرم تحت وب واقعی (Production) با Next.js، PostgreSQL و Docker در کنار توسعه سیستم دسکتاپ با Java و LibGDX. متقاضی موقعیت کارآموزی (Internship) یا برنامه‌نویس جونیور در حوزه‌های توسعه وب، مهندسی نرم‌افزار یا مهندسی هوش مصنوعی."
+    },
+    "portrait": {
+      "alt": {
+        "en": "Portrait of Nima Khalili",
+        "fa": "تصویر نیما خلیلی"
+      },
+      "width": 560,
+      "height": 560,
+      "fallback": "./assets/images/nima-portrait-560.jpg",
+      "sources": {
+        "avif": "./assets/images/nima-portrait-280.avif 280w, ./assets/images/nima-portrait-560.avif 560w",
+        "webp": "./assets/images/nima-portrait-280.webp 280w, ./assets/images/nima-portrait-560.webp 560w",
+        "jpg": "./assets/images/nima-portrait-280.jpg 280w, ./assets/images/nima-portrait-560.jpg 560w"
+      }
+    }
+  },
+  "contacts": {
+    "email": "dev.nimakhalili@gmail.com",
+    "emailHref": "mailto:dev.nimakhalili@gmail.com",
+    "phone": "+98 996 015 1721",
+    "phoneHref": "tel:+989960151721",
+    "telegram": "https://t.me/nimakh06",
+    "telegramHandle": "@nimakh06",
+    "website": "https://nimakhalili.ir",
+    "websiteDisplay": "nimakhalili.ir",
+    "github": "https://github.com/NimaKhalili-06",
+    "githubDisplay": "github.com/NimaKhalili-06",
+    "linkedin": "https://www.linkedin.com/in/nimakhalili/",
+    "linkedinDisplay": "linkedin.com/in/nimakhalili"
+  },
+  "education": [
+    {
+      "id": "sharif-ce",
+      "institution": {
+        "en": "Sharif University of Technology",
+        "fa": "دانشگاه صنعتی شریف"
+      },
+      "degree": {
+        "en": "B.Sc. in Computer Engineering — GPA: 18.83/20.00 (Semesters 1 & 2)",
+        "fa": "کارشناسی مهندسی کامپیوتر — معدل: ۱۸.۸۳ از ۲۰ (ترم‌های اول و دوم)"
+      },
+      "gpa": "18.83/20.00",
+      "period": {
+        "en": "Sep 2025 – Present",
+        "fa": "مهر ۱۴۰۴ – اکنون"
+      },
+      "location": {
+        "en": "Tehran, Iran",
+        "fa": "تهران، ایران"
+      },
+      "completedCoursework": {
+        "en": [
+          "Fundamentals of Programming (C)",
+          "Advanced Programming (Java)",
+          "Discrete Structures",
+          "Digital Logic"
+        ],
+        "fa": [
+          "مبانی برنامه‌سازی (C)",
+          "برنامه‌سازی پیشرفته (Java)",
+          "ساختارهای گسسته",
+          "مدارهای منطقی"
+        ]
+      },
+      "currentCoursework": {
+        "en": [
+          "Data Structures & Algorithms",
+          "Linear Algebra",
+          "Engineering Probability & Statistics"
+        ],
+        "fa": [
+          "ساختمان داده‌ها و الگوریتم‌ها (Data Structures & Algorithms)",
+          "جبر خطی",
+          "آمار و احتمال مهندسی"
+        ]
+      }
+    },
+    {
+      "id": "shahid-babaei-nodet",
+      "institution": {
+        "en": "Shahid Babaei High School (NODET / Sampad)",
+        "fa": "دبیرستان استعدادهای درخشان شهید بابایی (سمپاد)"
+      },
+      "degree": {
+        "en": "High School Diploma in Mathematics & Physics (National Organization for Development of Exceptional Talents)",
+        "fa": "دیپلم رشته ریاضی و فیزیک"
+      },
+      "period": {
+        "en": "Graduated 2025",
+        "fa": "فارغ‌التحصیل ۱۴۰۴"
+      },
+      "location": {
+        "en": "Iran",
+        "fa": "ایران"
+      },
+      "completedCoursework": {
+        "en": [],
+        "fa": []
+      },
+      "currentCoursework": {
+        "en": [],
+        "fa": []
+      }
+    }
+  ],
+  "honors": [
+    {
+      "id": "konkoor-2025",
+      "badge": {
+        "en": "Rank 44 · Top 0.03%",
+        "fa": "رتبه ۴۴ کشوری · ۰.۰۳٪ برتر"
+      },
+      "title": {
+        "en": "Ranked 44th (Top 0.03%) among ~150,000+ participants in the Iranian National University Entrance Exam (Konkoor), Mathematics & Physics (2025).",
+        "fa": "رتبه ۴۴ کشوری (۰.۰۳٪ برتر) در کنکور سراسری گروه آزمایشی علوم ریاضی و فنی از میان بیش از ۱۵۰٬۰۰۰ داوطلب (۱۴۰۴)."
+      }
+    },
+    {
+      "id": "chemistry-olympiad",
+      "badge": {
+        "en": "National Olympiad Qualifier",
+        "fa": "المپیاد کشوری شیمی"
+      },
+      "title": {
+        "en": "First-Stage Qualifier, Iranian National Chemistry Olympiad (10th Grade, NODET).",
+        "fa": "پذیرفته‌شده مرحله اول المپیاد کشوری شیمی (پایه دهم — دبیرستان استعدادهای درخشان)."
+      }
+    }
+  ],
+  "skills": [
+    {
+      "id": "languages",
+      "label": {
+        "en": "Core Languages",
+        "fa": "زبان‌های برنامه‌نویسی اصلی"
+      },
+      "items": [
+        { "en": "Java", "fa": "Java" },
+        { "en": "Python", "fa": "Python" },
+        { "en": "C", "fa": "C" },
+        { "en": "PHP", "fa": "PHP" },
+        { "en": "HTML5", "fa": "HTML5" },
+        { "en": "CSS3", "fa": "CSS3" }
+      ]
+    },
+    {
+      "id": "web-databases",
+      "label": {
+        "en": "Web & Databases (Hands-on)",
+        "fa": "توسعه وب و دیتابیس (تجربه پروژه‌ای)"
+      },
+      "items": [
+        { "en": "Next.js (App Router)", "fa": "Next.js (App Router)" },
+        { "en": "React", "fa": "React" },
+        { "en": "TypeScript", "fa": "TypeScript" },
+        { "en": "Tailwind CSS", "fa": "Tailwind CSS" },
+        { "en": "REST APIs", "fa": "REST APIs" },
+        { "en": "PostgreSQL", "fa": "PostgreSQL" },
+        { "en": "Drizzle ORM", "fa": "Drizzle ORM" }
+      ]
+    },
+    {
+      "id": "devops-tools",
+      "label": {
+        "en": "DevOps & Tools",
+        "fa": "ابزارها و DevOps"
+      },
+      "items": [
+        { "en": "Git", "fa": "Git" },
+        { "en": "GitHub", "fa": "GitHub" },
+        { "en": "Gradle", "fa": "Gradle" },
+        { "en": "Docker", "fa": "Docker" },
+        { "en": "Docker Compose", "fa": "Docker Compose" },
+        { "en": "Caddy", "fa": "Caddy" },
+        { "en": "Linux VPS Deployment", "fa": "Linux VPS Deployment" }
+      ]
+    },
+    {
+      "id": "concepts",
+      "label": {
+        "en": "Core Concepts",
+        "fa": "مفاهیم مهندسی نرم‌افزار"
+      },
+      "items": [
+        { "en": "OOP", "fa": "برنامه‌نویسی شیءگرا (OOP)" },
+        { "en": "MVC & Design Patterns", "fa": "معماری MVC و الگوهای طراحی" },
+        { "en": "Data Structures & Algorithms", "fa": "ساختمان داده‌ها و الگوریتم‌ها" },
+        { "en": "RBAC", "fa": "RBAC" },
+        { "en": "AI-Assisted Engineering", "fa": "توسعه به کمک هوش مصنوعی" }
+      ]
+    }
+  ],
+  "spokenLanguages": [
+    {
+      "id": "persian",
+      "name": {
+        "en": "Persian",
+        "fa": "فارسی"
+      },
+      "level": {
+        "en": "Native",
+        "fa": "زبان مادری"
+      }
+    },
+    {
+      "id": "english",
+      "name": {
+        "en": "English",
+        "fa": "انگلیسی"
+      },
+      "level": {
+        "en": "Upper-Intermediate (Strong Technical Reading & Documentation Proficiency)",
+        "fa": "متوسط رو به بالا (تسلط بالا بر مطالعه مستندات فنی، مقالات و منابع برنامه‌نویسی)"
+      }
+    }
+  ],
+  "resumeDocs": {
+    "en": {
+      "label": {
+        "en": "Resume PDF (EN)",
+        "fa": "رزومه انگلیسی (PDF)"
+      },
+      "href": "./assets/docs/Nima_Khalili_Resume.pdf",
+      "filename": "Nima_Khalili_Resume.pdf"
+    },
+    "fa": {
+      "label": {
+        "en": "Resume PDF (FA)",
+        "fa": "رزومه فارسی (PDF)"
+      },
+      "href": "./assets/docs/NimaKhalili.pdf",
+      "filename": "NimaKhalili.pdf"
+    }
+  }
+}
